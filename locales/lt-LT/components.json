@@ -53,6 +53,11 @@
       "keep": "Toliau veikti",
       "quit": "Vis tiek išeiti",
       "dontAsk": "Daugiau neklausti"
+    },
+    "metric": {
+      "title": "Rodomas rodiklis",
+      "desc": "Tendencija, Dalis ir Skaičius keičia spalvą pagal šio rodiklio slenksčius.",
+      "runner": "Didesnės reikšmės bėgiką pagreitina. Esant 70% atminties naudojimo jis tampa gintarinis, o esant 90%, raudonas."
     }
   },
   "metrics": {
@@ -64,7 +69,8 @@
       "disk": "Diskas",
       "network": "Tinklas",
       "board": "Pagrindinė plokštė",
-      "other": "Kita"
+      "other": "Kita",
+      "npu": "NPU"
     },
     "all": {
       "disk": "Išmanusis disko rodymas",
@@ -210,6 +216,12 @@
       "numbered": "Ventiliatorius {index}",
       "short": "Vent.",
       "option": "Ventiliatorius"
+    },
+    "npu": {
+      "short": "NPU",
+      "option": "Naudojimas",
+      "tag": "Apkrova",
+      "name": "NPU"
     }
   },
   "desktop": {
@@ -332,6 +344,7 @@
       "two": "Dvi eilutės",
       "one": "Viena eilutė"
     },
+    "compactLayout": "Kompaktiškas išdėstymas",
     "color": {
       "title": "Vertės spalva",
       "desc": "Vertės spalva įprastoje būsenoje; viršijus keičiasi pagal ribas.",
@@ -451,6 +464,7 @@
       "allDiskRates": "Programų dažniai yra sumos visuose diskuose.",
       "allNetworkRates": "Programų dažniai yra sumos visuose tinklo adapteriuose.",
       "networkUnavailable": "Tinklo srauto pagal procesą duomenys nepasiekiami.",
+      "npuUnavailable": "NPU naudojimas pagal procesą neprieinamas.",
       "more": "Daugiau veiksmų",
       "performance": "Atidaryti Našume",
       "history": "Žiūrėti istoriją"
@@ -570,7 +584,8 @@
     "look": {
       "size": "Dydis",
       "colors": "Spalva ir nepermatomumas",
-      "text": "Tekstas"
+      "text": "Tekstas",
+      "layout": "Išdėstymas"
     },
     "place": {
       "end": "Pusė",

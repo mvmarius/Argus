@@ -81,11 +81,13 @@
     },
     "cpu": {
       "label": "CPU",
-      "title": "Visos procesoriaus galios dalis"
+      "title": "Visos procesoriaus galios dalis",
+      "alternateTitle": "CPU laikas per sekundę visuose loginiuose procesoriuose."
     },
     "mem": {
       "label": "Atmintis",
-      "title": "Privatus darbinis rinkinys: fizinė atmintis, kurią naudoja tik šis procesas"
+      "title": "Privatus darbinis rinkinys: fizinė atmintis, kurią naudoja tik šis procesas",
+      "alternateTitle": "Antraštėje rodomas sistemos atminties naudojimas. Kiekvienoje eilutėje rodomas privatus darbinis rinkinys kaip visos fizinės atminties procentas."
     },
     "diskRead": {
       "label": "Disko skaitymas",
@@ -101,11 +103,13 @@
     },
     "gpu": {
       "label": "GPU",
-      "title": "Laiko dalis, kurią procesas naudoja užimčiausią GPU variklį"
+      "title": "Laiko dalis, kurią procesas naudoja užimčiausią GPU variklį",
+      "alternateTitle": "Laikas per sekundę, praleistas labiausiai apkrautame GPU variklyje."
     },
     "net": {
       "label": "Tinklas",
-      "title": "Baitai, išsiunčiami ir gaunami per sekundę, neįtraukiant grįžtamojo ryšio"
+      "title": "Baitai, išsiunčiami ir gaunami per sekundę, neįtraukiant grįžtamojo ryšio",
+      "alternateTitle": "Įvertinama pagal proceso spartą ir labiausiai apkrauto adapterio ryšio spartą, pirmenybę teikiant fiziniams adapteriams."
     },
     "threads": {
       "label": "Gijos",
@@ -386,6 +390,24 @@
     "cores": {
       "label": "CPU branduoliai",
       "title": "Branduoliai, kuriuos procesas gali naudoti, ribojami CPU rinkinių ar CPU giminingumo; visi branduoliai, kai niekas neriboja."
+    },
+    "disk": {
+      "label": "Diskas",
+      "title": "Iš viso baitų, nuskaitytų iš disko ir įrašytų į diską per sekundę, neįskaitant tinklo ir kitų įrenginių įvesties/išvesties",
+      "alternateTitle": "Aktyvus laikas labiausiai apkrautame diske, paskirstytas pagal nuskaitytus ir įrašytus baitus. ≈ žymi įverčius."
+    },
+    "userName": {
+      "label": "Naudotojo vardas",
+      "title": "Windows paskyra, kuria veikia procesas."
+    },
+    "npuEngine": {
+      "title": "Labiausiai apkrautas proceso NPU variklis.",
+      "label": "NPU variklis"
+    },
+    "npu": {
+      "label": "NPU",
+      "title": "Laiko dalis, kai procesas naudoja labiausiai apkrautą savo NPU variklį",
+      "alternateTitle": "Laikas per sekundę, praleistas labiausiai apkrautame NPU variklyje."
     }
   },
   "noMatch": "Joks procesas neatitinka „{query}“",
@@ -402,7 +424,13 @@
   "section": {
     "apps": "Programos",
     "background": "Fono procesai",
-    "windows": "Windows procesai"
+    "windows": "Windows procesai",
+    "entries": {
+      "one": "{count} elementas",
+      "few": "{count} elementai",
+      "many": "{count} elemento",
+      "other": "{count} elementų"
+    }
   },
   "user": {
     "system": "Sistema",
@@ -486,7 +514,8 @@
     "open": "Žiūrėti {device} Našume",
     "diskActive": "Aktyvu {value}%",
     "netTitle": "G: gauta, S: išsiųsta",
-    "netRates": "G: {received} S: {sent}"
+    "netRates": "G: {received} S: {sent}",
+    "resize": "Keisti proceso apžvalgos dydį"
   },
   "memoryScope": {
     "vital": "Visos sistemos fizinės atminties naudojimas yra bendra atmintis minus pasiekiama. Įtraukta naudojama ir pakeista atmintis.",
@@ -494,6 +523,9 @@
     "section": "Privačių darbinių rinkinių suma šioje kategorijoje. Bendra ir sistemos atmintis skaičiuojama atskirai."
   },
   "columns": {
+    "resourceValues": "Išteklių reikšmės",
+    "percentages": "Procentai",
+    "values": "Reikšmės",
     "choose": "Pasirinkti stulpelius",
     "autoWidth": "Automatiniai pločiai",
     "fullWidth": "Visas plotis",
@@ -518,7 +550,8 @@
       "io": "Diskas ir I/O",
       "network": "Tinklas",
       "gpu": "GPU",
-      "all": "Visi"
+      "all": "Visi",
+      "npu": "NPU"
     },
     "order": "Stulpelių tvarka",
     "moveUp": "Perkelti aukštyn",
@@ -530,7 +563,8 @@
     "noMatch": "Atitinkančių stulpelių nėra",
     "fixed": "Fiksuotas",
     "selectionSummary": "Pasirinkta: {count}",
-    "virtualAliases": "virtuali atmintis virtualūs baitai adreso rezervavimas"
+    "virtualAliases": "virtuali atmintis virtualūs baitai adreso rezervavimas",
+    "npuUnavailable": "NPU neaptiktas. Pasirinkti NPU stulpeliai paslėpti."
   },
   "basePriorityBetween": "Bazinį prioritetą nustatė Windows, tarp {below} ir {above}.",
   "basePriorityCustom": "Šio proceso bazinį prioritetą nustatė Windows.",

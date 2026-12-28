@@ -28,9 +28,15 @@
     },
     "disableOnly": "Galima tik išjungti"
   },
-  "copied": { "command": "komanda" },
+  "copied": {
+    "command": "komanda"
+  },
   "search": "Ieškoti pavadinimo, leidėjo ar komandos",
-  "column": { "publisher": "Leidėjas", "location": "Vieta", "trigger": "Aktyviklis" },
+  "column": {
+    "publisher": "Leidėjas",
+    "location": "Vieta",
+    "trigger": "Aktyviklis"
+  },
   "missing": {
     "label": "Failo trūksta",
     "title": "Programa, į kurią rodo ši komanda, nebeegzistuoja; šį elementą galima išjungti"

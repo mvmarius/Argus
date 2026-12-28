@@ -130,6 +130,7 @@
     "busy": "Vykdoma kita paslaugos operacija",
     "otherOwner": "Privilegijuota paslauga įgaliota kitai Windows paskyrai; prieš diegdami ją pašalinkite",
     "incompatible": "Privilegijuotos paslaugos versija nesuderinama; atnaujinkite paslaugą Nustatymuose",
+    "clientMismatch": "Privilegijuota tarnyba negalėjo patikrinti šios Argus kopijos. Atnaujinkite tarnybą iš šios kopijos.",
     "foreignService": "Tokio pat pavadinimo paslaugos Argus nesukonfigūravo; operacija sustabdyta",
     "taskManagerActive": "Task Manager pakeitimas patikimai neatšauktas, todėl paslaugos atnaujinimas ar pašalinimas sustabdytas; pirmiausia Nustatymuose atkurkite Windows Task Manager",
     "taskManagerConflict": "Kitos programos pakeitimas ar kelio filtras yra taskmgr.exe IFEO rakte. Argus jo neperrašys, todėl paslaugos atnaujinimas ar pašalinimas sustabdytas; išjunkite jį įrankyje, kuris jį įrašė, tada bandykite dar kartą",

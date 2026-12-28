@@ -104,6 +104,10 @@
     "cached": "Talpykloje",
     "pagedPool": "Puslapių telkinys",
     "uptime": "Veikimo laikas",
+    "boot": "Sistema paleista",
+    "availableMemory": "Laisva atmintis",
+    "dedicated": "Skirtoji GPU atmintis",
+    "runtime": "Likęs baterijos laikas",
     "orderHeld": "Rūšiavimas pristabdytas",
     "orderHeldHint": "Žymeklis yra virš procesų sąrašo: eilutės išlaiko vietas, kol rodmenys atnaujinami, ir persirūšiuoja žymekliui palikus sąrašą.",
     "paused": "Atnaujinimai pristabdyti",
@@ -117,7 +121,6 @@
     "body": "Argus yra nemokamas ir atvirojo kodo. Žvaigždutė GitHub padeda daugiau žmonių jį rasti ir tęsti kūrimą.",
     "open": "Žvaigždutė GitHub",
     "quiet": "Nepriminti",
-    "off": "Priminimas apie žvaigždutę išjungtas. Jį vėl galima įjungti Nustatymuose.",
     "settings": "Atidaryti nustatymus"
   },
   "portable": {

@@ -128,7 +128,8 @@
       "batteryTemp": "Akumuliatoriaus temperatūra",
       "processes": "Procesai",
       "threads": "Gijos",
-      "handles": "Rankenėlės"
+      "handles": "Rankenėlės",
+      "npu": "NPU naudojimas"
     },
     "short": {
       "cpuKernel": "Branduolio laikas",
@@ -282,7 +283,8 @@
       "gpuMem": "Skirtoji GPU atmintis",
       "power": "Energijos naudojimas",
       "threads": "Gijos",
-      "handles": "Rankenėlės"
+      "handles": "Rankenėlės",
+      "npu": "NPU"
     },
     "range": {
       "cpu": "Vidutinis CPU",
@@ -298,7 +300,8 @@
       "power": "Energijos naudojimas",
       "seen": "Įrašytas laikas",
       "threads": "Gijos",
-      "handles": "Rankenėlės"
+      "handles": "Rankenėlės",
+      "npu": "Vidutinis NPU"
     },
     "trend": "Tendencija · {name}",
     "trendTitle": "Pokytis pasirinktame diapazone, viršutinės juostos rodmenyje"
@@ -308,7 +311,8 @@
     "mem": "Atmintis",
     "disk": "Diskas",
     "net": "Tinklas",
-    "gpu": "GPU"
+    "gpu": "GPU",
+    "npu": "NPU"
   },
   "clearCursor": "Išvalyti žymeklį (Esc)",
   "selection": {
@@ -364,7 +368,8 @@
       "gpu": "GPU naudojimas",
       "mem": "Atminties naudojimas",
       "temp": "CPU temperatūra",
-      "net": "Tinklo gavimas"
+      "net": "Tinklo gavimas",
+      "npu": "NPU naudojimas"
     },
     "eventsTitle": "Įvykiai",
     "eventsCount": {
@@ -383,7 +388,8 @@
       "gpu": "GPU",
       "net": "Tinklas",
       "disk": "Diskas",
-      "gap": "Įrašų nėra"
+      "gap": "Įrašų nėra",
+      "npu": "NPU"
     },
     "event": {
       "cpu": "Didelė CPU apkrova",
@@ -391,7 +397,8 @@
       "mem": "Atminties spaudimas",
       "gpu": "Ilga didelė GPU apkrova",
       "net": "Didelis atsisiuntimas",
-      "disk": "Užimtas diskas"
+      "disk": "Užimtas diskas",
+      "npu": "Ilga didelė NPU apkrova"
     },
     "eventPeak": "{time} · didžiausia {peak}"
   },

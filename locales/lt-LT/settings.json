@@ -215,6 +215,7 @@
     },
     "outdated": "Paslaugos versija {service} neatitinka Argus {app}. Spustelėkite Atnaujinti paslaugą.",
     "incompatible": "Spustelėkite Atnaujinti paslaugą Argus atitinkančiai versijai įdiegti; tada Argus prie jos prisijungia.",
+    "devClientMismatch": "Kūrimo tarnyba negalėjo patikrinti šios versijos. Jei kiekvienas perrinkimas prašo atnaujinimo, paleiskite start.bat iš naujo, tada vieną kartą atnaujinkite tarnybą naujame lange.",
     "install": {
       "title": "Įjungti privilegijuotą paslaugą?",
       "body": "Fono paslauga paleidžiama su Windows ir leidžia dabartinei Windows paskyrai, daugiau neprašant leidimo:\n· užbaigti, pristabdyti ar tęsti bet kurio vartotojo procesus (išskyrus kritinius sistemos procesus) ir keisti jų prioritetą, CPU branduolius ir efektyvumo režimą;\n· paleisti, stabdyti ir ištrinti bet kurią Windows paslaugą ir keisti jos paleidimo tipą, įskaitant saugumo programinės įrangos ir Windows Update paslaugas;\n· uždaryti bet kurį IPv4 TCP ryšį ir matyti kiekvieno proceso failų užraktus, tinklo srautą bei disko skaitymus ir įrašymus;\n· užklausti disko SMART ir branduolio jutiklių duomenis, tik skaityti.\n\nKitos programos šioje paskyroje taip pat gali iškviesti paslaugą, faktiškai suteikdamos dalines administratoriaus teises. Diekite tik asmeninėje paskyroje. Diegimui reikia administratoriaus leidimo ir bet kada galima pašalinti Nustatymuose.",
@@ -233,6 +234,7 @@
     },
     "start": "Paleisti paslaugą",
     "update": "Atnaujinti paslaugą",
+    "manualUpdate": "Atnaujinti ranka",
     "ready": "Privilegijuota paslauga paruošta.",
     "uninstalled": "Privilegijuota paslauga pašalinta.",
     "broken": {
@@ -383,6 +385,8 @@
         "nicsDesc": "Gavimo ir siuntimo dažniai",
         "gpus": "Kiekvienas GPU",
         "gpusDesc": "Naudojimas, skirta GPU atmintis, galia",
+        "npus": "NPU",
+        "npusDesc": "NPU naudojimas pagal įrenginį ir procesą",
         "batteryDetail": "Baterijos išsamūs duomenys",
         "batteryDetailDesc": "Įtampa ir temperatūra",
         "processDisk": "Procesai: diskas",
@@ -595,8 +599,10 @@
     "route": {
       "label": "Atsisiuntimo šaltinis",
       "desc": "GitHub tarpiniai serveriai valdomi trečiųjų šalių ir gali matyti šio kompiuterio IP adresą bei atsisiunčiamus failus. Diegimo programos turi praeiti parašo ir versijos patikrinimus.",
+      "mirrorOnly": "Atnaujinimus gauti tik iš oficialaus Argus veidrodžio. Jei jis neprieinamas, bandykite vėliau arba pakeiskite šaltinį.",
       "auto": "Automatiškai (GitHub, oficialus veidrodis, tada tarpiniai serveriai)",
       "direct": "Tik GitHub",
+      "official": "Tik oficialus veidrodis",
       "proxy": "Tik GitHub tarpinis serveris"
     },
     "proxy": {
@@ -610,10 +616,6 @@
       "desc": "Priešdėlis, pridedamas prieš GitHub URL. Turi naudoti https, pvz., https://example.com/.",
       "label": "Pasirinktinio tarpinio serverio URL",
       "save": "Išsaugoti"
-    },
-    "star": {
-      "title": "Žvaigždutės priminimas",
-      "desc": "Kartą per dieną rodo kortelę apatiniame dešiniajame lango kampe, prašančią žvaigždutės GitHub."
     },
     "notify": {
       "title": "Pranešti, kai pasiekiamas atnaujinimas",
@@ -942,6 +944,10 @@
   "plugins": {
     "title": "Kalbos papildiniai",
     "desc": "Trečiųjų šalių sąsajos vertimai, Argus neperžiūrėti. Papildinys tik pakeičia sąsajos tekstą ir nieko vykdyti negali. Svarbūs raginimai, pvz., suteikiantys prieigą ar ištrinantys, visada rodo paties Argus tekstą.",
+    "browse": "Naršyti bendruomenės pluginus",
+    "browseHint": "Kalbos pluginų ieškokite ir jais dalinkitės GitHub kategorijoje Language Plugins.",
+    "guide": "Pluginų vadovas",
+    "guideHint": "Apsilankykite Argus svetainėje ir sužinokite, kaip rasti, pridėti ir dalintis kalbos pluginais.",
     "add": "Pridėti…",
     "template": "Eksportuoti šabloną…",
     "follow": "Tiesioginė peržiūra…",
