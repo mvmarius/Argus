@@ -345,6 +345,7 @@
     "title": "Diskas {index}",
     "titleVolumes": "Diskas {index} ({volumes})",
     "removableMedia": "Išimamas",
+    "ramDisk": "RAM diskas",
     "activeTime": "Aktyvus laikas",
     "transferRate": "Disko perdavimo dažnis",
     "read": "Skaitymas",

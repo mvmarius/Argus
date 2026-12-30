@@ -1,5 +1,6 @@
 {
   "ArgusFace": "Segoe UI",
+  "appRunning": "{product} veikia. Uždarykite ją ir bandykite dar kartą.",
   "ArgusTagline": "Greita, moderni, informatyvi Windows užduočių tvarkyklė",
   "ArgusVersion": "Versija {version}",
   "ArgusUpgradeFrom": "Atnaujina versiją {oldVersion} į {version}",
@@ -29,7 +30,6 @@
   "ArgusUninstalled": "Argus pašalinta",
   "ArgusUninstalledText": "Argus pašalinta iš šio kompiuterio.",
   "ArgusPawnIOKept": "Bendra PawnIO tvarkyklė lieka įdiegta, nes ją gali naudoti kita programinė įranga. Jei jos nebereikia, pašalinkite ją atskirai Windows nustatymuose → Programos.",
-  "appRunning": "{product} veikia. Uždarykite ją ir bandykite dar kartą.",
   "appRunningOkKill": "{product} veikia.\nSpustelėkite Gerai, kad baigtumėte.",
   "failedToKillApp": "Nepavyko baigti {product}. Uždarykite ją ir bandykite dar kartą.",
   "silentDowngrades": "Versijos pažeminimas nepalaikomas. Norėdami įdiegti senesnę versiją, pirmiausia pašalinkite dabartinę.\n",

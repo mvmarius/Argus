@@ -252,7 +252,8 @@
       "title": "Grupavimas",
       "cards": "Kortelės",
       "stripes": "Spalvų juostos",
-      "rules": "Skirtukai"
+      "rules": "Skirtukai",
+      "plain": "Nėra"
     },
     "topmost": {
       "title": "Visada viršuje"
@@ -298,7 +299,9 @@
       "title": "Grafikas",
       "desc": "Ką plytelės rodo su vertėmis. Pakeitimas čia galioja kiekvienam įrenginiui; vienam kitą pasirinkite skiltyje Turinys.",
       "curve": "Kreivė",
+      "side": "Šoninė kreivė",
       "bar": "Juosta",
+      "ring": "Žiedas",
       "none": "Nėra"
     },
     "devices": {
@@ -307,6 +310,16 @@
     "card": {
       "title": "Rodmens kortelė užvedus",
       "desc": "Rodikliui esant ant rodmenų grupės, šalia rodo jos įrenginio apžvalgą ir užimčiausias programas. Nerodoma įjungus „Praleisti spustelėjimus“."
+    },
+    "arrange": {
+      "title": "Išdėstymas",
+      "lead": "Vienas pagrindinis",
+      "side": "Greta",
+      "lines": "Po vieną eilutėje",
+      "auto": "Automatiškai"
+    },
+    "corner": {
+      "title": "Užapvalinti kampai"
     }
   },
   "taskbar": {
@@ -344,7 +357,6 @@
       "two": "Dvi eilutės",
       "one": "Viena eilutė"
     },
-    "compactLayout": "Kompaktiškas išdėstymas",
     "color": {
       "title": "Vertės spalva",
       "desc": "Vertės spalva įprastoje būsenoje; viršijus keičiasi pagal ribas.",
@@ -398,7 +410,8 @@
         "desc": "Procentų, temperatūrų ir dažnių dešimtainės vietos; Automatinis atitinka darbalaukio monitorių.",
         "auto": "Automatinis",
         "none": "0",
-        "one": "1"
+        "one": "1",
+        "even": "Lygus"
       },
       "percent": {
         "title": "Procento ženklas",
@@ -417,7 +430,12 @@
         "megabytes": "Bent {unit}",
         "whole": "Sveikieji skaičiai",
         "tenths": "1 dešimtainis",
+        "even": "trys skaitmenys",
         "bare": "Be % ženklo"
+      },
+      "even": {
+        "title": "Lygus",
+        "desc": "Spartos su trimis skaitmenimis, kad plotis liktų maždaug vienodas"
       }
     },
     "cut": {
@@ -510,6 +528,12 @@
     "card": {
       "title": "Rodmens kortelė užvedus",
       "desc": "Rodikliui esant ant rodmens, rodo jo įrenginio apžvalgą ir užimčiausias programas; ant „+N“ išvardija nerodomus rodmenis."
+    },
+    "plate": {
+      "title": "Fonas",
+      "none": "Nėra",
+      "card": "Kortelė",
+      "capsule": "Kapsulė"
     }
   },
   "planned": {
@@ -561,22 +585,14 @@
     },
     "at": "{monitor} › {tab}",
     "openAt": "Atidaryti redaktoriuje",
-    "tab": {
-      "content": "Turinys",
-      "look": "Išvaizda",
-      "window": "Langas",
-      "place": "Padėtis"
-    },
     "show": "Rodyti",
     "nothing": "Rodmenų nerodoma",
     "remove": "Pašalinti",
     "empty": "Įrenginių nerodoma. Pridėkite vieną žemiau.",
     "add": "Pridėti įrenginį",
-    "back": "Atgal",
     "device": {
-      "readings": "Rodmenys",
       "names": "Pavadinimai",
-      "graph": "Grafikas",
+      "hidden": "Nerodoma",
       "device": "Įrenginys",
       "single": "Standartinis",
       "double": "Dvigubas"
@@ -584,8 +600,7 @@
     "look": {
       "size": "Dydis",
       "colors": "Spalva ir nepermatomumas",
-      "text": "Tekstas",
-      "layout": "Išdėstymas"
+      "text": "Tekstas"
     },
     "place": {
       "end": "Pusė",
@@ -599,11 +614,156 @@
       "night": "Tamsus fonas",
       "day": "Šviesus fonas",
       "white": "Baltas fonas",
-      "taskbar": "Užduočių juosta · {display}"
+      "taskbar": "Užduočių juosta · {display}",
+      "click": "Spustelėkite keisti, vilkite perkelti",
+      "gap": "Tarp grupių: {width} px"
     },
     "title": {
       "desktop": "Redaguoti darbalaukio monitorių",
       "taskbar": "Redaguoti užduočių juostos monitorių"
+    },
+    "sheet": {
+      "home": "Bendri nustatymai",
+      "shape": "Forma",
+      "text": "Tekstas ir spalva",
+      "order": "Tvarka ir grupės",
+      "window": "Langas",
+      "place": "Vieta"
+    },
+    "set": {
+      "title": "Išankstiniai rinkiniai",
+      "daily": "Kasdienai",
+      "gaming": "Žaidimams",
+      "temperatures": "Temperatūros",
+      "network": "Tinklas",
+      "everything": "Viskas"
+    },
+    "said": {
+      "removed": "Pašalinta „{name}“",
+      "set": "Dabar rodoma „{name}“",
+      "parted": "Atskirta",
+      "joined": "Prijungta prie ankstesnės grupės",
+      "grouped": "Pergrupuota",
+      "plain": "Stilius grąžintas į pradinį",
+      "kept": "Išsaugota kaip „{name}“",
+      "look": "Dabar „{name}“",
+      "dropped": "Ištrinta „{name}“"
+    },
+    "card": {
+      "earlier": "Perkelti anksčiau",
+      "later": "Perkelti vėliau",
+      "name": "Pavadinimas",
+      "more": "Daugiau",
+      "less": "Mažiau",
+      "alone": "Duoti savo grupę",
+      "split": "Išskirstyti",
+      "join": "Prijungti prie ankstesnės grupės",
+      "color": "Spalva",
+      "own": "Nustatyta čia",
+      "asRest": "Naudoti viso stebėjimo nustatymą",
+      "unit": "Rodyti vienetą",
+      "raised": "Rodyti viršutiniame kampe",
+      "whole": "Visa grupė"
+    },
+    "undo": "Anuliuoti",
+    "redo": "Grąžinti",
+    "hints": {
+      "title": "Patarimai",
+      "step": "{at} / {count}",
+      "skip": "Praleisti",
+      "next": "Toliau",
+      "done": "Supratau",
+      "reading": {
+        "title": "Spustelėkite rodmenį, kad jį pakeistumėte",
+        "text": "Šalia atsidaro kortelė, kurioje galite jį pervadinti, perkelti ar pašalinti."
+      },
+      "gap": {
+        "title": "Vilkite tarpą, kad pakeistumėte atstumus",
+        "text": "Laikykite tarp dviejų grupių ir vilkite: atstumas tarp visų keičiasi kartu."
+      },
+      "more": {
+        "title": "Visa kita yra čia",
+        "text": "Spustelėkite skirtuką perjungti. Kiekvienas puslapis lieka toks, kokį palikote. Palaikykite žymeklį ant skirtuko, kad pamatytumėte, kas ten nustatyta."
+      },
+      "group": {
+        "title": "Vilkite pertvarkyti ir grupuoti",
+        "text": "Laikykite grupės rankenėlę ar tuščią jos dalį, kad vilktumėte visą grupę. Vilkite rodmenį į kitą grupę arba lauk į savąją."
+      }
+    },
+    "drag": {
+      "move": "Perkelti čia",
+      "alone": "Sava grupė",
+      "into": "Pridėti prie „{name}“",
+      "off": "Atleiskite pašalinti",
+      "where": "Vilkite šalia rodmens arba tarp grupių"
+    },
+    "group": {
+      "count": "Rodmenys: {count}",
+      "add": "Pridėti rodmenį",
+      "note": "Rodmenys vienoje dėžutėje stovi kartu. Vilkite pertvarkyti.",
+      "unshown": "Nerodoma: spustelėkite pridėti arba vilkite aukštyn",
+      "new": "Vilkite čia, kad turėtų savo grupę",
+      "summary": "Grupės: {groups}, rodmenys: {count}",
+      "by": {
+        "device": "Pagal įrenginį",
+        "use": "Pagal naudojimą"
+      }
+    },
+    "tone": {
+      "usual": "Įrenginio spalva",
+      "cyan": "Žydra",
+      "violet": "Violetinė",
+      "pink": "Rožinė",
+      "amber": "Gintarinė",
+      "green": "Žalia",
+      "blue": "Mėlyna",
+      "any": "Kita spalva"
+    },
+    "own": {
+      "title": "Mano stiliai",
+      "name": "Mano stilius {number}",
+      "made": "Pakeista iš pradinio stiliaus",
+      "plain": "Atkurti numatytąjį",
+      "keep": "Išsaugoti kaip mano stilių",
+      "full": "Nėra vietos daugiau nei {most}",
+      "drop": "Ištrinti „{name}“"
     }
+  },
+  "spacing": {
+    "title": "Atstumai",
+    "overall": "Bendras",
+    "desc": "Pasirinkus vieną, taip pat nustatomi iš naujo atskirai reguliuoti tarpai.",
+    "compact": "Kompaktiškas",
+    "standard": "Standartinis",
+    "loose": "Laisvas",
+    "each": "Atskiri tarpai",
+    "adjusted": "Reguliuota: {count}",
+    "edge": "Kraštai",
+    "ends": "Abu galai",
+    "groups": "Tarp grupių",
+    "inside": "Kortelių viduje",
+    "within": "Tarp rodmenų",
+    "name": "Pavadinimas iki reikšmės",
+    "unit": "Reikšmė iki vieneto",
+    "rows": "Tarp eilučių",
+    "align": {
+      "title": "Lygiavimas",
+      "auto": "Automatiškai",
+      "left": "Kairėje",
+      "center": "Centre",
+      "right": "Dešinėje"
+    },
+    "separator": {
+      "title": "Skirtukas",
+      "none": "Nėra",
+      "line": "Linija",
+      "dot": "Taškas"
+    }
+  },
+  "group": {
+    "rates": "Spartos",
+    "load": "Apkrova",
+    "two": "{one}, {two}",
+    "other": "Kita"
   }
 }
